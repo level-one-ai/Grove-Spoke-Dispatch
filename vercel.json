@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "fluid": true,
+  "functions": {
+    "api/cin7-pos.js": {
+      "maxDuration": 60
+    },
+    "api/push-po.js": {
+      "maxDuration": 60
+    },
+    "api/unpush-po.js": {
+      "maxDuration": 30
+    },
+    "api/spoke-plans.js": {
+      "maxDuration": 30
+    },
+    "api/spoke-stops.js": {
+      "maxDuration": 30
+    },
+    "api/*.js": {
+      "maxDuration": 15
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    }
+  ]
+}
